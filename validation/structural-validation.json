@@ -1,5 +1,5 @@
 {
-  "root": "/var/tmp/hsugi/tmp/claude-1000/s/399887948746/scratchpad/f/motoko-lab",
+  "root": ".",
   "status": "pass",
   "stats": {
     "file_count": 491,
