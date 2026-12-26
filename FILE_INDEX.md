@@ -3,7 +3,7 @@
 このファイルはpathだけを列挙するため、各ファイルのsize/hashが変わってもindex構造は安定します。
 完全性確認には`MANIFEST.sha256`を使用してください。
 
-Indexed files: **452**
+Indexed files: **491**
 
 ## Root
 
@@ -41,6 +41,7 @@ Indexed files: **452**
 - `.github/copilot-instructions.md`
 - `.github/workflows/ci.yml`
 - `.github/workflows/docs.yml`
+- `.github/workflows/drill.yml`
 - `.github/workflows/replica.yml`
 
 ## `apps/`
@@ -53,7 +54,9 @@ Indexed files: **452**
 - `apps/01_creator_proof_registry/backend/src/Commitment.mo`
 - `apps/01_creator_proof_registry/backend/src/Dispute.mo`
 - `apps/01_creator_proof_registry/backend/src/DisputeLog.mo`
+- `apps/01_creator_proof_registry/backend/src/Export.mo`
 - `apps/01_creator_proof_registry/backend/src/Identity.mo`
+- `apps/01_creator_proof_registry/backend/src/Quota.mo`
 - `apps/01_creator_proof_registry/backend/src/RecordDigest.mo`
 - `apps/01_creator_proof_registry/backend/src/Validation.mo`
 - `apps/01_creator_proof_registry/backend/src/main.mo`
@@ -62,20 +65,29 @@ Indexed files: **452**
 - `apps/01_creator_proof_registry/docs/CERTIFIED_QUERIES.md`
 - `apps/01_creator_proof_registry/docs/COMMITMENT_V1.md`
 - `apps/01_creator_proof_registry/docs/DISPUTES.md`
+- `apps/01_creator_proof_registry/docs/FRONTEND.md`
 - `apps/01_creator_proof_registry/docs/IDENTITY.md`
 - `apps/01_creator_proof_registry/docs/THREAT_MODEL.md`
 - `apps/01_creator_proof_registry/docs/UPGRADE_PLAN.md`
+- `apps/01_creator_proof_registry/frontend/client.mjs`
+- `apps/01_creator_proof_registry/frontend/client.test.mjs`
+- `apps/01_creator_proof_registry/frontend/index.html`
 - `apps/01_creator_proof_registry/icp.yaml`
 - `apps/01_creator_proof_registry/mops.lock`
 - `apps/01_creator_proof_registry/mops.toml`
 - `apps/01_creator_proof_registry/test/Commitment.test.mo`
 - `apps/01_creator_proof_registry/test/Dispute.test.mo`
+- `apps/01_creator_proof_registry/test/Export.test.mo`
 - `apps/01_creator_proof_registry/test/Identity.test.mo`
 - `apps/01_creator_proof_registry/test/RecordDigest.test.mo`
 - `apps/01_creator_proof_registry/test/Validation.test.mo`
 - `apps/01_creator_proof_registry/test/dispute-log.mjs`
 - `apps/01_creator_proof_registry/test/record-digest.mjs`
 - `apps/01_creator_proof_registry/test/replica.test.mjs`
+- `apps/01_creator_proof_registry/tools/export/bundle.mjs`
+- `apps/01_creator_proof_registry/tools/export/cli.mjs`
+- `apps/01_creator_proof_registry/tools/export/export.test.mjs`
+- `apps/01_creator_proof_registry/tools/export/format.mjs`
 - `apps/02_merkle_anchor/.gitignore`
 - `apps/02_merkle_anchor/Makefile`
 - `apps/02_merkle_anchor/README.md`
@@ -269,6 +281,13 @@ Indexed files: **452**
 - `docs/26_GOVERNANCE_DECISION_RECORD.md`
 - `docs/27_TENANT_SHARDING_DESIGN.md`
 - `docs/28_SUPPLY_CHAIN.md`
+- `docs/29_OBSERVABILITY.md`
+- `docs/30_STATE_MACHINE_TESTING.md`
+- `docs/31_PORTABLE_EXPORT.md`
+- `docs/32_PRIVACY_AND_DATA_PROTECTION.md`
+- `docs/33_SECURITY_AUDIT.md`
+- `docs/34_WRITE_QUOTAS.md`
+- `docs/35_DISASTER_RECOVERY.md`
 
 ## `github/`
 
@@ -360,6 +379,15 @@ Indexed files: **452**
 
 - `notes/README.md`
 
+## `observability/`
+
+- `observability/alerts.json`
+
+## `privacy/`
+
+- `privacy/fields.json`
+- `privacy/warnings.json`
+
 ## `protocol/`
 
 - `protocol/AI_ATTESTATION.md`
@@ -447,23 +475,33 @@ Indexed files: **452**
 - `scripts/build_docs_site.py`
 - `scripts/check_all_apps.sh`
 - `scripts/check_api_surface.py`
+- `scripts/check_audit_findings.py`
 - `scripts/check_candid_compat.py`
+- `scripts/check_observability.py`
+- `scripts/check_privacy.py`
 - `scripts/check_privileged_actions.py`
 - `scripts/check_reproducible_build.sh`
 - `scripts/check_supply_chain.py`
 - `scripts/create_issues.sh`
 - `scripts/create_labels.sh`
 - `scripts/deploy_app.sh`
+- `scripts/freeze_audit_scope.sh`
 - `scripts/generate_file_index.py`
 - `scripts/graphify.sh`
 - `scripts/install_didc.sh`
 - `scripts/issue_loader.py`
 - `scripts/package_kit.py`
+- `scripts/restore_drill.mjs`
 - `scripts/run_offline_checks.sh`
 - `scripts/toolchain_env.sh`
 - `scripts/validate_kit.py`
 - `scripts/vendor_core_offline.sh`
 - `scripts/verify_versions.sh`
+
+## `security/`
+
+- `security/audit/FROZEN.json`
+- `security/audit/findings.json`
 
 ## `supply-chain/`
 
@@ -471,6 +509,8 @@ Indexed files: **452**
 
 ## `tools/`
 
+- `tools/observability/model.mjs`
+- `tools/observability/model.test.mjs`
 - `tools/pocket-ic/c2pa-bridge.test.mjs`
 - `tools/pocket-ic/certificate.mjs`
 - `tools/pocket-ic/certified-record.mjs`
@@ -481,6 +521,13 @@ Indexed files: **452**
 - `tools/pocket-ic/vc.test.mjs`
 - `tools/sharding/model.mjs`
 - `tools/sharding/model.test.mjs`
+- `tools/state-machine/framework.mjs`
+- `tools/state-machine/framework.test.mjs`
+- `tools/state-machine/models/bounty.mjs`
+- `tools/state-machine/models/marketplace.mjs`
+- `tools/state-machine/models/metering.mjs`
+- `tools/state-machine/models/registry.mjs`
+- `tools/state-machine/run.mjs`
 
 ## `validation/`
 
@@ -500,4 +547,5 @@ Indexed files: **452**
 - `validation/candid-fixtures/renamed-method.did`
 - `validation/candid-fixtures/required-argument-field.did`
 - `validation/execution-tests.txt`
+- `validation/restore-drill.json`
 - `validation/structural-validation.json`

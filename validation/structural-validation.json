@@ -1,34 +1,33 @@
 {
-  "root": "/var/tmp/hsugi/tmp/claude-1000/-mnt-data-repos-github-com/06a7429a-4bdd-4854-8a27-c4f2e18310f5/scratchpad/motoko-a/rel/motoko-lab",
+  "root": "/var/tmp/hsugi/tmp/claude-1000/s/399887948746/scratchpad/f/motoko-lab",
   "status": "pass",
   "stats": {
-    "file_count": 452,
-    "directory_count": 97,
-    "total_bytes": 2656903,
-    "total_lines": 56059,
+    "file_count": 491,
+    "directory_count": 107,
+    "total_bytes": 3126592,
+    "total_lines": 66313,
     "application_count": 6,
-    "numbered_doc_count": 29,
+    "numbered_doc_count": 36,
     "issue_count": 45,
     "issue_label_count": 38,
     "milestone_count": 6,
-    "public_api_method_count": 125
+    "public_api_method_count": 137
   },
   "passed": {
     "app_required_files": 72,
     "candid_structure": 21,
     "issue_front_matter": 45,
-    "json_parse": 53,
+    "json_parse": 59,
     "metadata_consistency": 1,
-    "motoko_candid_api_surface": 125,
-    "motoko_delimiters": 89,
-    "motoko_imports": 125,
+    "motoko_candid_api_surface": 137,
+    "motoko_delimiters": 92,
+    "motoko_imports": 131,
     "protocol_required_files": 10,
-    "protocol_schema_examples": 4,
-    "relative_links": 52,
-    "script_shebang": 21,
+    "relative_links": 54,
+    "script_shebang": 25,
     "toml_parse": 7,
-    "utf8_lf": 436,
-    "yaml_parse": 26
+    "utf8_lf": 474,
+    "yaml_parse": 27
   },
   "warnings": [
     "apps/01_creator_proof_registry/mops.lock does not end with LF",
@@ -37,7 +36,10 @@
     "apps/05_usage_metered_saas/mops.lock does not end with LF",
     "apps/06_distributed_llm/llm_shim/src/main.mo has no Map-backed state; verify persistence design",
     "apps/06_distributed_llm/worker/src/main.mo has no Map-backed state; verify persistence design",
-    "labs/migration-chain/mops.lock does not end with LF"
+    "labs/migration-chain/mops.lock does not end with LF",
+    "jsonschema is unavailable; protocol example validation skipped",
+    "scripts/check_audit_findings.py is not executable",
+    "scripts/check_privacy.py is not executable"
   ],
   "errors": []
 }

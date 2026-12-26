@@ -1,112 +1,117 @@
 Motoko Mastery Kit offline execution checks
 Snapshot: 2026-07-20 JST
-Root: /var/tmp/hsugi/tmp/claude-1000/-mnt-data-repos-github-com/06a7429a-4bdd-4854-8a27-c4f2e18310f5/scratchpad/motoko-a/rel/motoko-lab
+Root: .
 
-[1/12] Shell syntax
-+ bash -n /var/tmp/hsugi/tmp/claude-1000/-mnt-data-repos-github-com/06a7429a-4bdd-4854-8a27-c4f2e18310f5/scratchpad/motoko-a/rel/motoko-lab/scripts/bootstrap_toolchain.sh
+[1/18] Shell syntax
++ bash -n ./scripts/bootstrap_toolchain.sh
 
-+ bash -n /var/tmp/hsugi/tmp/claude-1000/-mnt-data-repos-github-com/06a7429a-4bdd-4854-8a27-c4f2e18310f5/scratchpad/motoko-a/rel/motoko-lab/scripts/check_all_apps.sh
++ bash -n ./scripts/check_all_apps.sh
 
-+ bash -n /var/tmp/hsugi/tmp/claude-1000/-mnt-data-repos-github-com/06a7429a-4bdd-4854-8a27-c4f2e18310f5/scratchpad/motoko-a/rel/motoko-lab/scripts/check_reproducible_build.sh
++ bash -n ./scripts/check_reproducible_build.sh
 
-+ bash -n /var/tmp/hsugi/tmp/claude-1000/-mnt-data-repos-github-com/06a7429a-4bdd-4854-8a27-c4f2e18310f5/scratchpad/motoko-a/rel/motoko-lab/scripts/create_issues.sh
++ bash -n ./scripts/create_issues.sh
 
-+ bash -n /var/tmp/hsugi/tmp/claude-1000/-mnt-data-repos-github-com/06a7429a-4bdd-4854-8a27-c4f2e18310f5/scratchpad/motoko-a/rel/motoko-lab/scripts/create_labels.sh
++ bash -n ./scripts/create_labels.sh
 
-+ bash -n /var/tmp/hsugi/tmp/claude-1000/-mnt-data-repos-github-com/06a7429a-4bdd-4854-8a27-c4f2e18310f5/scratchpad/motoko-a/rel/motoko-lab/scripts/deploy_app.sh
++ bash -n ./scripts/deploy_app.sh
 
-+ bash -n /var/tmp/hsugi/tmp/claude-1000/-mnt-data-repos-github-com/06a7429a-4bdd-4854-8a27-c4f2e18310f5/scratchpad/motoko-a/rel/motoko-lab/scripts/graphify.sh
++ bash -n ./scripts/freeze_audit_scope.sh
 
-+ bash -n /var/tmp/hsugi/tmp/claude-1000/-mnt-data-repos-github-com/06a7429a-4bdd-4854-8a27-c4f2e18310f5/scratchpad/motoko-a/rel/motoko-lab/scripts/install_didc.sh
++ bash -n ./scripts/graphify.sh
 
-+ bash -n /var/tmp/hsugi/tmp/claude-1000/-mnt-data-repos-github-com/06a7429a-4bdd-4854-8a27-c4f2e18310f5/scratchpad/motoko-a/rel/motoko-lab/scripts/run_offline_checks.sh
++ bash -n ./scripts/install_didc.sh
 
-+ bash -n /var/tmp/hsugi/tmp/claude-1000/-mnt-data-repos-github-com/06a7429a-4bdd-4854-8a27-c4f2e18310f5/scratchpad/motoko-a/rel/motoko-lab/scripts/toolchain_env.sh
++ bash -n ./scripts/run_offline_checks.sh
 
-+ bash -n /var/tmp/hsugi/tmp/claude-1000/-mnt-data-repos-github-com/06a7429a-4bdd-4854-8a27-c4f2e18310f5/scratchpad/motoko-a/rel/motoko-lab/scripts/vendor_core_offline.sh
++ bash -n ./scripts/toolchain_env.sh
 
-+ bash -n /var/tmp/hsugi/tmp/claude-1000/-mnt-data-repos-github-com/06a7429a-4bdd-4854-8a27-c4f2e18310f5/scratchpad/motoko-a/rel/motoko-lab/scripts/verify_versions.sh
++ bash -n ./scripts/vendor_core_offline.sh
 
-[2/12] Python source compilation without bytecode output
++ bash -n ./scripts/verify_versions.sh
+
+[2/18] Python source compilation without bytecode output
 ok: scripts/build_docs_site.py
 ok: scripts/check_api_surface.py
+ok: scripts/check_audit_findings.py
 ok: scripts/check_candid_compat.py
+ok: scripts/check_observability.py
+ok: scripts/check_privacy.py
 ok: scripts/check_privileged_actions.py
 ok: scripts/check_supply_chain.py
 ok: scripts/generate_file_index.py
 ok: scripts/issue_loader.py
 ok: scripts/package_kit.py
 ok: scripts/validate_kit.py
-compiled: 9 Python files
+compiled: 12 Python files
 
-[3/12] Node syntax
-+ node --check /var/tmp/hsugi/tmp/claude-1000/-mnt-data-repos-github-com/06a7429a-4bdd-4854-8a27-c4f2e18310f5/scratchpad/motoko-a/rel/motoko-lab/protocol/tools/ai-attestation.mjs
+[3/18] Node syntax
++ node --check ./protocol/tools/ai-attestation.mjs
 
-+ node --check /var/tmp/hsugi/tmp/claude-1000/-mnt-data-repos-github-com/06a7429a-4bdd-4854-8a27-c4f2e18310f5/scratchpad/motoko-a/rel/motoko-lab/protocol/tools/ai-attestation.test.mjs
++ node --check ./protocol/tools/ai-attestation.test.mjs
 
-+ node --check /var/tmp/hsugi/tmp/claude-1000/-mnt-data-repos-github-com/06a7429a-4bdd-4854-8a27-c4f2e18310f5/scratchpad/motoko-a/rel/motoko-lab/protocol/tools/c2pa-bridge.mjs
++ node --check ./protocol/tools/c2pa-bridge.mjs
 
-+ node --check /var/tmp/hsugi/tmp/claude-1000/-mnt-data-repos-github-com/06a7429a-4bdd-4854-8a27-c4f2e18310f5/scratchpad/motoko-a/rel/motoko-lab/protocol/tools/c2pa-crosscheck.mjs
++ node --check ./protocol/tools/c2pa-crosscheck.mjs
 
-+ node --check /var/tmp/hsugi/tmp/claude-1000/-mnt-data-repos-github-com/06a7429a-4bdd-4854-8a27-c4f2e18310f5/scratchpad/motoko-a/rel/motoko-lab/protocol/tools/c2pa.mjs
++ node --check ./protocol/tools/c2pa.mjs
 
-+ node --check /var/tmp/hsugi/tmp/claude-1000/-mnt-data-repos-github-com/06a7429a-4bdd-4854-8a27-c4f2e18310f5/scratchpad/motoko-a/rel/motoko-lab/protocol/tools/c2pa.test.mjs
++ node --check ./protocol/tools/c2pa.test.mjs
 
-+ node --check /var/tmp/hsugi/tmp/claude-1000/-mnt-data-repos-github-com/06a7429a-4bdd-4854-8a27-c4f2e18310f5/scratchpad/motoko-a/rel/motoko-lab/protocol/tools/cbor.mjs
++ node --check ./protocol/tools/cbor.mjs
 
-+ node --check /var/tmp/hsugi/tmp/claude-1000/-mnt-data-repos-github-com/06a7429a-4bdd-4854-8a27-c4f2e18310f5/scratchpad/motoko-a/rel/motoko-lab/protocol/tools/commitment.mjs
++ node --check ./protocol/tools/commitment.mjs
 
-+ node --check /var/tmp/hsugi/tmp/claude-1000/-mnt-data-repos-github-com/06a7429a-4bdd-4854-8a27-c4f2e18310f5/scratchpad/motoko-a/rel/motoko-lab/protocol/tools/cose.mjs
++ node --check ./protocol/tools/cose.mjs
 
-+ node --check /var/tmp/hsugi/tmp/claude-1000/-mnt-data-repos-github-com/06a7429a-4bdd-4854-8a27-c4f2e18310f5/scratchpad/motoko-a/rel/motoko-lab/protocol/tools/crosscheck.mjs
++ node --check ./protocol/tools/crosscheck.mjs
 
-+ node --check /var/tmp/hsugi/tmp/claude-1000/-mnt-data-repos-github-com/06a7429a-4bdd-4854-8a27-c4f2e18310f5/scratchpad/motoko-a/rel/motoko-lab/protocol/tools/jcs.mjs
++ node --check ./protocol/tools/jcs.mjs
 
-+ node --check /var/tmp/hsugi/tmp/claude-1000/-mnt-data-repos-github-com/06a7429a-4bdd-4854-8a27-c4f2e18310f5/scratchpad/motoko-a/rel/motoko-lab/protocol/tools/jumbf.mjs
++ node --check ./protocol/tools/jumbf.mjs
 
-+ node --check /var/tmp/hsugi/tmp/claude-1000/-mnt-data-repos-github-com/06a7429a-4bdd-4854-8a27-c4f2e18310f5/scratchpad/motoko-a/rel/motoko-lab/protocol/tools/merkle.mjs
++ node --check ./protocol/tools/merkle.mjs
 
-+ node --check /var/tmp/hsugi/tmp/claude-1000/-mnt-data-repos-github-com/06a7429a-4bdd-4854-8a27-c4f2e18310f5/scratchpad/motoko-a/rel/motoko-lab/protocol/tools/merkle.test.mjs
++ node --check ./protocol/tools/merkle.test.mjs
 
-+ node --check /var/tmp/hsugi/tmp/claude-1000/-mnt-data-repos-github-com/06a7429a-4bdd-4854-8a27-c4f2e18310f5/scratchpad/motoko-a/rel/motoko-lab/protocol/tools/merkle-vectors.mjs
++ node --check ./protocol/tools/merkle-vectors.mjs
 
-+ node --check /var/tmp/hsugi/tmp/claude-1000/-mnt-data-repos-github-com/06a7429a-4bdd-4854-8a27-c4f2e18310f5/scratchpad/motoko-a/rel/motoko-lab/protocol/tools/multikey.mjs
++ node --check ./protocol/tools/multikey.mjs
 
-+ node --check /var/tmp/hsugi/tmp/claude-1000/-mnt-data-repos-github-com/06a7429a-4bdd-4854-8a27-c4f2e18310f5/scratchpad/motoko-a/rel/motoko-lab/protocol/tools/principal.mjs
++ node --check ./protocol/tools/principal.mjs
 
-+ node --check /var/tmp/hsugi/tmp/claude-1000/-mnt-data-repos-github-com/06a7429a-4bdd-4854-8a27-c4f2e18310f5/scratchpad/motoko-a/rel/motoko-lab/protocol/tools/provenance-cli.mjs
++ node --check ./protocol/tools/provenance-cli.mjs
 
-+ node --check /var/tmp/hsugi/tmp/claude-1000/-mnt-data-repos-github-com/06a7429a-4bdd-4854-8a27-c4f2e18310f5/scratchpad/motoko-a/rel/motoko-lab/protocol/tools/provenance-cli.test.mjs
++ node --check ./protocol/tools/provenance-cli.test.mjs
 
-+ node --check /var/tmp/hsugi/tmp/claude-1000/-mnt-data-repos-github-com/06a7429a-4bdd-4854-8a27-c4f2e18310f5/scratchpad/motoko-a/rel/motoko-lab/protocol/tools/vc-example.mjs
++ node --check ./protocol/tools/vc-example.mjs
 
-+ node --check /var/tmp/hsugi/tmp/claude-1000/-mnt-data-repos-github-com/06a7429a-4bdd-4854-8a27-c4f2e18310f5/scratchpad/motoko-a/rel/motoko-lab/protocol/tools/vc.mjs
++ node --check ./protocol/tools/vc.mjs
 
-+ node --check /var/tmp/hsugi/tmp/claude-1000/-mnt-data-repos-github-com/06a7429a-4bdd-4854-8a27-c4f2e18310f5/scratchpad/motoko-a/rel/motoko-lab/protocol/tools/vc.test.mjs
++ node --check ./protocol/tools/vc.test.mjs
 
-+ node --check /var/tmp/hsugi/tmp/claude-1000/-mnt-data-repos-github-com/06a7429a-4bdd-4854-8a27-c4f2e18310f5/scratchpad/motoko-a/rel/motoko-lab/protocol/tools/x509.mjs
++ node --check ./protocol/tools/x509.mjs
 
-[4/12] Provenance protocol tests
-+ node /var/tmp/hsugi/tmp/claude-1000/-mnt-data-repos-github-com/06a7429a-4bdd-4854-8a27-c4f2e18310f5/scratchpad/motoko-a/rel/motoko-lab/protocol/tools/provenance-cli.test.mjs
+[4/18] Provenance protocol tests
++ node ./protocol/tools/provenance-cli.test.mjs
 ok: 192 assertions — 6 official RFC 8785 vectors, 21 accepted and 26 rejected edge vectors, 17 accepted and 22 rejected commitment vectors, 2 provenance vectors
 
-+ node /var/tmp/hsugi/tmp/claude-1000/-mnt-data-repos-github-com/06a7429a-4bdd-4854-8a27-c4f2e18310f5/scratchpad/motoko-a/rel/motoko-lab/protocol/tools/merkle.test.mjs
++ node ./protocol/tools/merkle.test.mjs
 ok: 568 merkle checks — 98 transparency-dev probes, 15 trees, 7 multiproofs, 21 rejections
 
-[5/12] C2PA bridge tests
-+ node /var/tmp/hsugi/tmp/claude-1000/-mnt-data-repos-github-com/06a7429a-4bdd-4854-8a27-c4f2e18310f5/scratchpad/motoko-a/rel/motoko-lab/protocol/tools/c2pa.test.mjs
+[5/18] C2PA bridge tests
++ node ./protocol/tools/c2pa.test.mjs
 c2pa bridge: 116 checks passed
 
-[6/12] Verifiable credential tests
-+ node /var/tmp/hsugi/tmp/claude-1000/-mnt-data-repos-github-com/06a7429a-4bdd-4854-8a27-c4f2e18310f5/scratchpad/motoko-a/rel/motoko-lab/protocol/tools/vc.test.mjs
+[6/18] Verifiable credential tests
++ node ./protocol/tools/vc.test.mjs
 verifiable credentials: 80 checks passed
 
-[7/12] AI attestation tests
-+ node /var/tmp/hsugi/tmp/claude-1000/-mnt-data-repos-github-com/06a7429a-4bdd-4854-8a27-c4f2e18310f5/scratchpad/motoko-a/rel/motoko-lab/protocol/tools/ai-attestation.test.mjs
+[7/18] AI attestation tests
++ node ./protocol/tools/ai-attestation.test.mjs
 ai attestation: 51 checks passed
 
-[8/12] Tenant sharding model
-+ node /var/tmp/hsugi/tmp/claude-1000/-mnt-data-repos-github-com/06a7429a-4bdd-4854-8a27-c4f2e18310f5/scratchpad/motoko-a/rel/motoko-lab/tools/sharding/model.test.mjs
+[8/18] Tenant sharding model
++ node ./tools/sharding/model.test.mjs
   ok  all 6 delivery orders of a three-way duplicate give the index the same answer
   ok  the earliest commitment holds the hash, whichever shard reported first
   ok  an exact tie on commitment time is broken by shard id, and the later claim is kept as a duplicate, not deleted
@@ -171,23 +176,265 @@ ai attestation: 51 checks passed
 
 sharding model: 61 checks passed
 
-[9/12] Motoko/Candid API surface
-+ python3 /var/tmp/hsugi/tmp/claude-1000/-mnt-data-repos-github-com/06a7429a-4bdd-4854-8a27-c4f2e18310f5/scratchpad/motoko-a/rel/motoko-lab/scripts/check_api_surface.py /var/tmp/hsugi/tmp/claude-1000/-mnt-data-repos-github-com/06a7429a-4bdd-4854-8a27-c4f2e18310f5/scratchpad/motoko-a/rel/motoko-lab --json-report /var/tmp/hsugi/tmp/claude-1000/-mnt-data-repos-github-com/06a7429a-4bdd-4854-8a27-c4f2e18310f5/scratchpad/motoko-a/rel/motoko-lab/validation/api-surface.json --markdown-report /var/tmp/hsugi/tmp/claude-1000/-mnt-data-repos-github-com/06a7429a-4bdd-4854-8a27-c4f2e18310f5/scratchpad/motoko-a/rel/motoko-lab/validation/API_SURFACE.md
-Motoko/Candid API surface: PASS
-Applications: 6 | Methods: 125
+[9/18] Observability model
++ node ./tools/observability/model.test.mjs
+  ok  below: under the critical line is critical
+  ok  below: between the lines is a warning
+  ok  below: above the warning line is ok
+  ok  above: the critical line is not yet critical (strictly greater)
+  ok  above: past the critical line is critical
+  ok  is_true: false is ok
+  ok  is_true: true is critical
+  ok  10 days of cycles at the current burn is a 10 day runway
+  ok  a canister that is not burning has an unbounded runway, not a zero one
+  ok  no cycles is no runway
+  ok  a negative balance is refused rather than projected
+  ok  a warning starts pending, it does not page on the first sample
+  ok  nothing is sent while the alert is pending
+  ok  the alert fires once the breach outlasts for_seconds
+  ok  the first page is a warning
+  ok  the alert keeps firing as the runway shrinks
+  ok  crossing the critical line escalates, it does not wait for the repeat interval
+  ok  the critical page carries the runbook anchor
+  ok  every critical notification has a runbook
+  ok  an old pending payment is visible as a critical alert
+  ok  index lag is visible as a critical alert
+  ok  the page names both the payment queue and the index, not just "something is wrong"
+  ok  a deployment annotation binds the canister, version, module hash, time and author
+  ok  an annotation without a full module hash is refused
+  ok  the first deployment with an annotation is explained
+  ok  a module hash change without an annotation is a finding
+  ok  an annotation that does not match the running bytes is a finding
+  ok  an unexplained module hash change raises the deployment-annotation alert
+  ok  it is a ticket, not a page: a missing annotation is not an outage
+  ok  a scrape that stops is an alert, not silence
+  ok  the gap is firing
+  ok  the gap pages as critical and carries its runbook
+  ok  a signal with no sample is unknown, never ok
+  ok  a gap lasting many scrapes pages once, not once per scrape
+  ok  the gap resolves when the backend answers again
+  ok  a shard that did not report is returned as missing, not folded in as a zero
+  ok  a signal no shard reported has no value, so it cannot be read as healthy
+  ok  only maxPerWindow distinct alerts page inside the window
+  ok  the alerts past the cap are recorded as suppressed, not dropped
+  ok  a repeat of a firing alert inside its repeat interval is coalesced, not re-paged
+  ok  a burst shorter than for_seconds is not a page
+  ok  a sustained breach pages once
+  ok  a brief recovery inside clear_seconds does not resolve the alert
+  ok  a sustained recovery resolves the alert, and the resolve is not coalesced
+  ok  counts and balances aggregate by sum
+  ok  a rate aggregates by max, not by sum
+  ok  index lag takes the worst shard
+  ok  the aggregate is over the shards that reported
+  ok  a silent shard pages with the silent-shard runbook
+  ok  cycle-runway: routes to a known route
+  ok  cycle-runway: a critical rule has a runbook anchor
+  ok  cycle-runway: has for/clear/repeat timings
+  ok  index-lag: routes to a known route
+  ok  index-lag: a critical rule has a runbook anchor
+  ok  index-lag: has for/clear/repeat timings
+  ok  pending-payment-age: routes to a known route
+  ok  pending-payment-age: a critical rule has a runbook anchor
+  ok  pending-payment-age: has for/clear/repeat timings
+  ok  failed-update-rate: routes to a known route
+  ok  failed-update-rate: a critical rule has a runbook anchor
+  ok  failed-update-rate: has for/clear/repeat timings
+  ok  archive-growth-deviation: routes to a known route
+  ok  archive-growth-deviation: a critical rule has a runbook anchor
+  ok  archive-growth-deviation: has for/clear/repeat timings
+  ok  upgrade-smoke-failure: routes to a known route
+  ok  upgrade-smoke-failure: a critical rule has a runbook anchor
+  ok  upgrade-smoke-failure: has for/clear/repeat timings
+  ok  telemetry-gap: routes to a known route
+  ok  telemetry-gap: a critical rule has a runbook anchor
+  ok  telemetry-gap: has for/clear/repeat timings
+  ok  shard-silent: routes to a known route
+  ok  shard-silent: a critical rule has a runbook anchor
+  ok  shard-silent: has for/clear/repeat timings
+  ok  deployment-annotation: routes to a known route
+  ok  deployment-annotation: has for/clear/repeat timings
+  ok  cycle_runway_days: is either alerted on or recorded-only with a reason
+  ok  cycles_balance: is either alerted on or recorded-only with a reason
+  ok  cycles_burn: is either alerted on or recorded-only with a reason
+  ok  heap_bytes: is either alerted on or recorded-only with a reason
+  ok  stable_bytes: is either alerted on or recorded-only with a reason
+  ok  record_count: is either alerted on or recorded-only with a reason
+  ok  usage_event_count: is either alerted on or recorded-only with a reason
+  ok  failed_update_rate: is either alerted on or recorded-only with a reason
+  ok  pending_payment_age_seconds: is either alerted on or recorded-only with a reason
+  ok  index_lag_seconds: is either alerted on or recorded-only with a reason
+  ok  growth_deviation: is either alerted on or recorded-only with a reason
+  ok  upgrade_smoke_failed: is either alerted on or recorded-only with a reason
+  ok  telemetry_gap: is either alerted on or recorded-only with a reason
+  ok  shard_silent: is either alerted on or recorded-only with a reason
+  ok  annotation_missing: is either alerted on or recorded-only with a reason
+  ok  module_hash: is either alerted on or recorded-only with a reason
 
-[10/12] GitHub automation dry-runs
+observability model: 91 checks passed
+
+[10/18] State-machine framework
++ node --check ./tools/state-machine/framework.mjs
+
++ node --check ./tools/state-machine/framework.test.mjs
+
++ node --check ./tools/state-machine/run.mjs
+
++ node --check ./tools/state-machine/models/bounty.mjs
+
++ node --check ./tools/state-machine/models/marketplace.mjs
+
++ node --check ./tools/state-machine/models/metering.mjs
+
++ node --check ./tools/state-machine/models/registry.mjs
+
++ node ./tools/state-machine/framework.test.mjs
+  ok  the same seed replays the same draws
+  ok  a different seed gives a different sequence
+  ok  a zero-weight choice is never drawn
+  ok  registry: 300 steps are generated
+  ok  registry: generation is deterministic per seed
+  ok  registry: a different seed explores differently
+  ok  registry: every generated step names a command
+  ok  registry: five more seeds x 400 steps predict without a contradiction
+  ok  marketplace: 300 steps are generated
+  ok  marketplace: generation is deterministic per seed
+  ok  marketplace: a different seed explores differently
+  ok  marketplace: every generated step names a command
+  ok  marketplace: five more seeds x 400 steps predict without a contradiction
+  ok  bounty: 300 steps are generated
+  ok  bounty: generation is deterministic per seed
+  ok  bounty: a different seed explores differently
+  ok  bounty: every generated step names a command
+  ok  bounty: five more seeds x 400 steps predict without a contradiction
+  ok  metering: 300 steps are generated
+  ok  metering: generation is deterministic per seed
+  ok  metering: a different seed explores differently
+  ok  metering: every generated step names a command
+  ok  metering: five more seeds x 400 steps predict without a contradiction
+  ok  the runner advances the model once per step
+  ok  a mismatched observation fails at its step
+  ok  the same disagreement with different ids has one signature
+  ok  a different command or variant has a different signature
+  ok  the same failing step failing the same way is the same failure
+  ok  a different failing step is not the same failure
+  ok  the shrinker reduces six steps to the two that trigger the failure (7 attempts)
+  ok  the shrinker leaves a passing sequence alone
+
+state-machine framework: 31 checks passed
+
+[11/18] Export format and tooling
++ node --check ./apps/01_creator_proof_registry/tools/export/bundle.mjs
+
++ node --check ./apps/01_creator_proof_registry/tools/export/cli.mjs
+
++ node --check ./apps/01_creator_proof_registry/tools/export/export.test.mjs
+
++ node --check ./apps/01_creator_proof_registry/tools/export/format.mjs
+
++ node ./apps/01_creator_proof_registry/tools/export/export.test.mjs
+  ok  the commitment digest vector is unchanged
+  ok  the record digest vector is unchanged
+  ok  redaction changes the record digest
+  ok  the commitment root vector is unchanged
+  ok  the record root vector is unchanged
+  ok  the page checksum vector is unchanged
+  ok  redaction replaces the pointer without touching the input
+  ok  collect fetches every entry in bounded pages
+  ok  the bundle records one file per page
+  ok  the summary travels with the bundle
+  ok  verification recomputes the same digests the source did
+  ok  an interrupted export throws instead of writing an incomplete bundle
+  ok  the interrupted bundle remembers where it stopped
+  ok  the resumed export completes
+  ok  the resume does not re-fetch the commitments it already verified
+  ok  a page edited on disk fails verification
+  ok  restore imports every entry
+  ok  restoreFinish returns the restored summary
+  ok  a target whose summary disagrees with the export is rejected
+  ok  a page with a forged checksum is refused
+  ok  a page with a real checksum verifies
+  ok  a page verified under the other policy is refused
+
+export format and tooling: 22 checks passed
+
+[12/18] Privacy field classification
++ python3 ./scripts/check_privacy.py . --self-test
+Privacy field classification
+Fields: 344 across 8 interfaces
+  hashed: 22
+  metadata: 2
+  public: 288
+  sealed: 1
+  user-content: 31
+Status: PASS
+  ok  [self-test] an unclassified field is caught
+  ok  [self-test] a raw-personal class is refused
+  ok  [self-test] a low-entropy hash without mitigation is refused
+  ok  [self-test] user content without a warning is refused
+  ok  [self-test] an unknown warning id is refused
+  ok  [self-test] a sealed field without a custodian process is refused
+
+[13/18] Security audit register
++ python3 ./scripts/check_audit_findings.py . --self-test
+Security audit findings register
+Findings: 0
+Auditor: not commissioned yet
+Status: PASS
+  ok  [self-test] an open high finding blocks the launch
+  ok  [self-test] an accepted risk without an owner is refused
+  ok  [self-test] an expired acceptance is refused
+  ok  [self-test] a remediated finding without a re-test is refused
+  ok  [self-test] an unknown severity is refused
+
+[14/18] Creator frontend client
++ node --check ./apps/01_creator_proof_registry/frontend/client.mjs
+
++ node --check ./apps/01_creator_proof_registry/frontend/client.test.mjs
+
++ node ./apps/01_creator_proof_registry/frontend/client.test.mjs
+  ok  SHA-256 matches the published vector
+  ok  the manifest digest matches the RFC 8785 canonicalizer used by the CLI
+  ok  key order does not change the manifest digest
+  ok  the client commitment matches the protocol implementation (rrkah-fq…)
+  ok  the client commitment matches the protocol implementation (renrk-ey…)
+  ok  the client record digest matches the test implementation (revoked record)
+  ok  the client record digest matches for an active record
+  ok  a decoded principal object and its bytes encode the same
+  ok  no pending reveal before a commit
+  ok  the pending reveal survives a reload
+  ok  the pending state carries the artifact hash, never the artifact
+  ok  the pending state has exactly the recovery fields
+  ok  clearing the pending reveal removes it
+  ok  hashing, canonicalization and both encodings work with fetch disabled
+  ok  the streamed digest of a large file equals the in-memory digest
+  ok  a matching revoked record verifies and says so
+  ok  the revoked state is prominent
+  ok  a record altered in transit fails verification
+  ok  the failure says what happened in plain words
+  ok  the UI copy for irreversible-publication is verbatim from privacy/warnings.json
+  ok  the UI copy for no-personal-data is verbatim from privacy/warnings.json
+  ok  the UI copy for private-evidence-off-chain is verbatim from privacy/warnings.json
+  ok  the warnings render in the order asked for
+
+creator frontend client: 23 checks passed
+
+[15/18] Motoko/Candid API surface
++ python3 ./scripts/check_api_surface.py . --json-report ./validation/api-surface.json --markdown-report ./validation/API_SURFACE.md
+Motoko/Candid API surface: PASS
+Applications: 6 | Methods: 137
+
+[16/18] GitHub automation dry-runs
 Dry run only. Set APPLY=1 TARGET_REPO=owner/repo after review.
 label commands: 40
 Dry run only. Set APPLY=1 TARGET_REPO=owner/repo after review.
 issue dry-run output lines: 45
 
-[11/12] Structural validation
-+ python3 /var/tmp/hsugi/tmp/claude-1000/-mnt-data-repos-github-com/06a7429a-4bdd-4854-8a27-c4f2e18310f5/scratchpad/motoko-a/rel/motoko-lab/scripts/validate_kit.py /var/tmp/hsugi/tmp/claude-1000/-mnt-data-repos-github-com/06a7429a-4bdd-4854-8a27-c4f2e18310f5/scratchpad/motoko-a/rel/motoko-lab --json-report /var/tmp/hsugi/tmp/claude-1000/-mnt-data-repos-github-com/06a7429a-4bdd-4854-8a27-c4f2e18310f5/scratchpad/motoko-a/rel/motoko-lab/validation/structural-validation.json
+[17/18] Structural validation
++ python3 ./scripts/validate_kit.py . --json-report ./validation/structural-validation.json
 Motoko Mastery Kit structural validation
 Status: PASS
-Files: 452 | Lines: 56037 | Size: 2.5 MiB
-Apps: 6 | Issues: 45 | Numbered docs: 29
+Files: 491 | Lines: 66238 | Size: 3.0 MiB
+Apps: 6 | Issues: 45 | Numbered docs: 36
 
 Warnings:
 - apps/01_creator_proof_registry/mops.lock does not end with LF
@@ -197,12 +444,15 @@ Warnings:
 - apps/06_distributed_llm/llm_shim/src/main.mo has no Map-backed state; verify persistence design
 - apps/06_distributed_llm/worker/src/main.mo has no Map-backed state; verify persistence design
 - labs/migration-chain/mops.lock does not end with LF
+- jsonschema is unavailable; protocol example validation skipped
+- scripts/check_audit_findings.py is not executable
+- scripts/check_privacy.py is not executable
 
 All offline structural checks passed.
 Run check_all_apps.sh for pinned native compilation; PocketIC remains a separate integration gate.
-JSON report: /var/tmp/hsugi/tmp/claude-1000/-mnt-data-repos-github-com/06a7429a-4bdd-4854-8a27-c4f2e18310f5/scratchpad/motoko-a/rel/motoko-lab/validation/structural-validation.json
+JSON report: ./validation/structural-validation.json
 
-[12/12] Workspace hygiene
+[18/18] Workspace hygiene
 No generated dependency or cache directory can reach the package.
 
 OFFLINE CHECKS: PASS
